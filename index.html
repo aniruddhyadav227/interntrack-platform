@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InternTrack | Find Your Future</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">Intern<span>Track.</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#internships">Internships</a>
+    <a href="#tracker">My Tracker</a>
+  </nav>
+  <button class="profile">AY</button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">YOUR CAREER STARTS HERE ✦</span>
+    <h1>Discover Your<br><span>Next Opportunity.</span></h1>
+    <p>Explore internships, build skills, track applications and take the first step towards your dream career.</p>
+    <a href="#internships" class="primary-btn">Explore Internships ↗</a>
+  </div>
+  <div class="hero-card">
+    <div class="circle">✦</div>
+    <h2>Your Future<br>Starts Today.</h2>
+    <p>Find opportunities. Gain experience.</p>
+    <div class="progress">
+      <div><span>Career progress</span><b>85%</b></div>
+      <div class="bar"><span></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div><h2 id="totalJobs">8</h2><p>Opportunities</p></div>
+  <div><h2 id="totalApplied">0</h2><p>Applications</p></div>
+  <div><h2 id="totalSaved">0</h2><p>Saved Jobs</p></div>
+  <div><h2 id="totalInterviews">0</h2><p>Interviews</p></div>
+</section>
+
+<section class="section" id="internships">
+  <div class="section-title">
+    <span class="tag">EXPLORE & GROW</span>
+    <h2>Find Your <span>Internship.</span></h2>
+    <p>Discover opportunities that match your interests.</p>
+  </div>
+
+  <div class="filters">
+    <input type="search" id="search" placeholder="Search role, company or skill...">
+    <select id="domain">
+      <option value="all">All Domains</option>
+      <option value="Development">Development</option>
+      <option value="Design">Design</option>
+      <option value="Data">Data</option>
+      <option value="Cybersecurity">Cybersecurity</option>
+      <option value="Marketing">Marketing</option>
+    </select>
+    <select id="mode">
+      <option value="all">All Work Modes</option>
+      <option value="Remote">Remote</option>
+      <option value="Hybrid">Hybrid</option>
+      <option value="On-site">On-site</option>
+    </select>
+    <select id="sort">
+      <option value="featured">Featured</option>
+      <option value="high">Highest Stipend</option>
+      <option value="low">Lowest Stipend</option>
+    </select>
+  </div>
+
+  <div class="quick-filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="paid">Paid</button>
+    <button class="filter" data-filter="remote">Remote</button>
+    <button class="filter" data-filter="saved">Saved</button>
+  </div>
+
+  <div class="job-grid" id="jobGrid"></div>
+  <p id="empty" class="empty" hidden>No internships found. Try different filters.</p>
+</section>
+
+<section class="section tracker" id="tracker">
+  <div class="section-title">
+    <span class="tag">YOUR WORKSPACE</span>
+    <h2>Application <span>Tracker.</span></h2>
+    <p>Manage and track your career opportunities.</p>
+  </div>
+  <div class="tracker-cards">
+    <div>Applied <b id="appliedCount">0</b></div>
+    <div>Interview <b id="interviewCount">0</b></div>
+    <div>Selected <b id="selectedCount">0</b></div>
+    <div>Rejected <b id="rejectedCount">0</b></div>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>POSITION</th><th>COMPANY</th><th>DATE</th><th>STATUS</th><th>ACTION</th></tr>
+      </thead>
+      <tbody id="applicationList"></tbody>
+    </table>
+  </div>
+  <p id="noApplications" class="empty">Your applications will appear here.</p>
+</section>
+
+<footer>
+  <a href="#" class="logo">Intern<span>Track.</span></a>
+  <p>Turning ambition into opportunity. © 2026 InternTrack</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
